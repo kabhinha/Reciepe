@@ -32,6 +32,7 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
+    "jazzmin",
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
@@ -53,6 +54,48 @@ MIDDLEWARE = [
 
 # Custom user model
 AUTH_USER_MODEL = 'config.User'
+
+# Jazzmin settings
+JAZZMIN_SETTINGS = {
+    "site_title": "Recipe Admin",
+    "site_header": "Recipe Dashboard",
+    "site_brand": "Recipe",
+    "welcome_sign": "Welcome, Abhi 👋",
+    "copyright": "Recipe",
+    "search_model": "auth.User",
+
+    # Top menu links
+    "topmenu_links": [
+        {"name": "Site", "url": "/", "new_window": True},
+        {"model": "auth.User"},
+        {"app": "config"},
+    ],
+
+    # UI tweaks
+    "show_sidebar": True,
+    "navigation_expanded": True,
+    "hide_apps": [],
+    "hide_models": [],
+
+    # Icons (FontAwesome)
+    "icons": {
+        "auth": "fas fa-users-cog",
+        "auth.user": "fas fa-user",
+        "auth.Group": "fas fa-users",
+        "config.user": "fas fa-id-badge",
+    },
+
+    # Order apps/models in sidebar
+    "order_with_respect_to": ["auth", "config"],
+}
+
+JAZZMIN_UI_TWEAKS = {
+    "theme": "solar",              # try: "flatly", "cosmo", "litera", "darkly", "solar", "slate"
+    "dark_mode_theme": "solar",
+    "navbar": "navbar navbar-expand-lg bg-primary",
+    "sidebar": "sidebar-dark-primary",
+    "accent": "accent-primary",
+}
 
 ROOT_URLCONF = 'core.urls'
 

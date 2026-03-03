@@ -14,3 +14,4 @@ pillow>=9.0
 psycopg2>=2.9
 psycopg2-binary>=2.9
 psycopg[binary]>=3.1
+django-jazzmin==3.0.1
