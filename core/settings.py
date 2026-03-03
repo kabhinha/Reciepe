@@ -51,6 +51,9 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
 
+# Custom user model
+AUTH_USER_MODEL = 'config.User'
+
 ROOT_URLCONF = 'core.urls'
 
 TEMPLATES = [
